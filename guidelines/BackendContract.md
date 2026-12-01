@@ -104,7 +104,7 @@ Request body:
 
 ```json
 {
-  "voice": "El3gkPAhMU9R5biL3rtU",
+  "voice": "<elevenlabs_voice_id>",
   "model": "eleven_multilingual_v2",
   "responseFormat": "mp3",
   "guidedSession": {
@@ -121,10 +121,10 @@ Response body:
 
 ```json
 {
-  "audioUrl": "https://sztefmznsleedqythllo.supabase.co/storage/v1/object/public/audio/rituals/ritual_123/audio.mp3",
+  "audioUrl": "https://<project-ref>.supabase.co/storage/v1/object/public/audio/rituals/ritual_123/audio.mp3",
   "status": "ready",
   "provider": "elevenlabs",
-  "voice": "El3gkPAhMU9R5biL3rtU",
+  "voice": "<elevenlabs_voice_id>",
   "model": "eleven_multilingual_v2"
 }
 ```
